@@ -1,5 +1,5 @@
 Weekly Minutes
-# Date: 2/7/2022
+## Date: 2/7/2022
 Description: This is our first meeting. We discussed which languages we were best at and assigned sections to complete for the SRS document. 
 * We will be using Python, C++, and JavaScript. 
 * We have not quite determined how we will store user information. 
