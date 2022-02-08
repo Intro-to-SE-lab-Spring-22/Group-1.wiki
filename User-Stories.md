@@ -1,11 +1,11 @@
 1. As a user, I want to be able to login or create an account so that I may join the website. 
 2. As a user, I am required to enter a strong password when creating my account. 
 * Acceptance Criteria: 
-* * Must contain at least 8 characters 
-* * Must contain letters, numbers, and special characters only
+ * Must contain at least 8 characters 
+ * Must contain letters, numbers, and special characters only
 3. As a user, I am required to enter an email
 * Acceptance Criteria: 
-* * The email must be new and unique. It cannot have an associated account. 
+ * The email must be new and unique. It cannot have an associated account. 
 4. As a user, I want to be able to access/edit my account information. 
 5. A user should be to be able to send a friend request.
 6. A user should be able to accept or deny a friend request.
