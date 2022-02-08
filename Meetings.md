@@ -1,4 +1,4 @@
-# Weekly Meeting 1
+# Meeting - 1
 ## Date: 2/7/2022
 ### Description: This is our first meeting. We discussed which languages we were best at and assigned sections to complete for the SRS document. 
 * We will be using Python, C++, and JavaScript. 
