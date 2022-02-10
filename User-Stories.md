@@ -1,6 +1,6 @@
 # Core Feature 1: User Account
 ## User Story 1: Register New Account
-### As a user, I want to create an account so that I can access the social media website. 
+As a user, I want to create an account so that I can access the social media website. 
 * Priority: High
 * Risk: High
 * Acceptance Criteria: 
@@ -8,67 +8,67 @@
     * User needs to provide a password with a length of at least 8 characters 
 
 ## User Story 2: Login 
-### As a user, I want to be able to login at any time so that I can access my timeline. 
+As a user, I want to be able to login at any time so that I can access my timeline. 
 * Priority: High
 * Risk: High
 * Acceptance Criteria: 
     * User needs to provide a registered email and its coinciding, correct password
 
 ## User Story 3: Delete Account
-### As a user, I want to be able to delete my account so that I can remove my information from the web application. 
+As a user, I want to be able to delete my account so that I can remove my information from the web application. 
 * Priority: High
 * Risk: High
 * Acceptance Criteria: 
     * User needs to confirm account deletion by clicking a button labeled: Confirm
 
 ## User Story 4: Edit Account Information
-### As a user, I want to be able to edit my account information so that it may store accurate or desired information.
+As a user, I want to be able to edit my account information so that it may store accurate or desired information.
 * Priority: Medium
 * Risk: Medium
 
 ## User Story 5: Logout 
-### As a user, I want to be able to logout of my account so that I can close my session with the website.
+As a user, I want to be able to logout of my account so that I can close my session with the website.
 * Priority: High 
 * Risk: High
 
 # Core Feature 2: User Timeline
 ## User Story 6: Post a Status
-### As a user, I want to be able to post a status so that I can share what I am thinking.
+As a user, I want to be able to post a status so that I can share what I am thinking.
 * Priority: 
 * Risk: 
 
 ## User Story 7: Edit a Status
-### As a user, I want to be able to post a status so that I can change what is on my page.
+As a user, I want to be able to post a status so that I can change what is on my page.
 * Priority: 
 * Risk: 
 
 ## User Story 8: Delete a Status
-### As a user, I want to be able to delete a status so that I can control what is on my page.
+As a user, I want to be able to delete a status so that I can control what is on my page.
 * Priority: 
 * Risk: 
 
 # Core Feature 3: Friend Interactions
 ## User Story 9: Accept a Friend Request
-### As a user, I want to be able to accept friend requests so that I can connect with other peers.
+As a user, I want to be able to accept friend requests so that I can connect with other peers.
 * Priority: 
 * Risk: 
 
 ## User Story 10: Send a Friend Request
-### As a user, I want to be able to send friend requests so that I can grow my network.
+As a user, I want to be able to send friend requests so that I can grow my network.
 * Priority: 
 * Risk: 
 
 ## User Story 11: Like a Friend's Post
-### As a user, I want to be able to like a friend's post so that I can show support.
+As a user, I want to be able to like a friend's post so that I can show support.
 * Priority: 
 * Risk: 
 
 ## User Story 12: Comment on Friend's Post
-### As a user, I want to be able to comment on a friend's post so that I can share my thoughts.
+As a user, I want to be able to comment on a friend's post so that I can share my thoughts.
 * Priority: 
 * Risk: 
 
 ## User Story 13: Share a Friend's Post
-### As a user, I want to be able to share a friend's post so that it will be viewable on my profile.
+As a user, I want to be able to share a friend's post so that it will be viewable on my profile.
 * Priority: 
 * Risk: 
