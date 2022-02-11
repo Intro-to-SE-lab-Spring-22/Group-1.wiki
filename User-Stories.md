@@ -34,41 +34,41 @@ As a user, I want to be able to logout of my account so that I can close my sess
 # Core Feature 2: User Timeline
 ## User Story 6: Post a Status
 As a user, I want to be able to post a status so that I can share what I am thinking.
-* Priority: 
-* Risk: 
+* Priority: High
+* Risk: Medium
 
 ## User Story 7: Edit a Status
 As a user, I want to be able to post a status so that I can change what is on my page.
-* Priority: 
-* Risk: 
+* Priority: Medium
+* Risk: Medium
 
 ## User Story 8: Delete a Status
 As a user, I want to be able to delete a status so that I can control what is on my page.
-* Priority: 
-* Risk: 
+* Priority: Medium
+* Risk: Medium
 
 # Core Feature 3: Friend Interactions
 ## User Story 9: Accept a Friend Request
 As a user, I want to be able to accept friend requests so that I can connect with other peers.
-* Priority: 
-* Risk: 
+* Priority: High
+* Risk: High
 
 ## User Story 10: Send a Friend Request
 As a user, I want to be able to send friend requests so that I can grow my network.
-* Priority: 
-* Risk: 
+* Priority: High
+* Risk: High
 
 ## User Story 11: Like a Friend's Post
 As a user, I want to be able to like a friend's post so that I can show support.
-* Priority: 
-* Risk: 
+* Priority: High
+* Risk: Medium
 
 ## User Story 12: Comment on Friend's Post
 As a user, I want to be able to comment on a friend's post so that I can share my thoughts.
-* Priority: 
-* Risk: 
+* Priority: High
+* Risk: Medium
 
 ## User Story 13: Share a Friend's Post
 As a user, I want to be able to share a friend's post so that it will be viewable on my profile.
-* Priority: 
-* Risk: 
+* Priority: High
+* Risk: Medium
