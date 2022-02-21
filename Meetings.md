@@ -5,4 +5,11 @@
 * We have not quite determined how we will store user information. 
 * We created a Google Doc to complete the SRS Document (Michelle - Sections 1&5, Peter - Section 2, Philip - Section 3, Connor - Section 4) 
 
+# Meeting - 2
+## Date: 2/14/2022
+### Description: We discussed methods on developing our platform. 
+* Michelle will start on the framework using react. 
+
+
+
  
