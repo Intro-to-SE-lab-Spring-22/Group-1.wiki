@@ -8,7 +8,8 @@
 # Meeting - 2
 ## Date: 2/14/2022
 ### Description: We discussed methods on developing our platform. 
-* Michelle will start on the framework using react. 
+* Michelle will start on the framework using react.
+* Team reviewed Sprint 2 rubric
 
 
 
