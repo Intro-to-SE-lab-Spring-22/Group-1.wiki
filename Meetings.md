@@ -11,8 +11,12 @@
 * Michelle will start on the framework using react.
 * Team reviewed Sprint 2 rubric
 
+# Meeting - 3
+## Date: 2/17/2022
+* Group met for 35 minutes on API environment. Mostly finished with login, assigned tasks for core feature 2.
+
 # Meeting - 4
-## Date: 2/27/2022
+## Date: 2/28/2022
 ### Description: We set development roles. 
 * Michelle will continue working on core feature 1.
 * Connor will start working on core feature 2.
@@ -20,5 +24,8 @@
 * Philip will start working on connecting us to circle CI.
 * Next Meeting start planning on Sprint 3 role assignments. 
 
+# Meeting - 5
+## Date: 3/6/2022
+### Description: Individual meeting between Michelle and Connor over core feature 2. 
 
  
