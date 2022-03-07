@@ -1,1 +1,0 @@
-Group met for 35 minutes on API environment. Mostly finished with login, assigned tasks for core feature 2.
