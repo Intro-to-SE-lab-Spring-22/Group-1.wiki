@@ -28,4 +28,8 @@
 ## Date: 3/6/2022
 ### Description: Individual meeting between Michelle and Connor over core feature 2. 
 
+# Meeting - 6
+## Date: 3/6/2022
+### Description: Group met and discussed lab demonstration and what is left for Sprint 2.
+
  
