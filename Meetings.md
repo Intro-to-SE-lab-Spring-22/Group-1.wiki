@@ -30,6 +30,6 @@
 
 # Meeting - 6
 ## Date: 3/6/2022
-### Description: Group met and discussed lab demonstration and what is left for Sprint 2.
+* Group met and discussed lab demonstration and what is left for Sprint 2.
 
  
