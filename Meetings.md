@@ -43,4 +43,7 @@
 * Group met and discussed our GitHub's compliance to the Grading Rubric and finishing the pathway between backend and frontend for core features 1 and 2.
 * Meeting lasted 1 hour.
 
- 
+ # Meeting - 8
+## Date: 3/21/2022
+* Group met and talked about requirements for sprint 3.
+* Meeting lasted 1 hour.
