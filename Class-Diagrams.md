@@ -1,1 +1,1 @@
-The class diagrams for Group 1
+Class Diagrams for Group 1
