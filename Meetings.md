@@ -47,3 +47,8 @@
 ## Date: 3/21/2022
 * Group met and talked about requirements for sprint 3.
 * Meeting lasted 1 hour.
+
+# Meeting - 9
+## Date: 3/28/2022
+* Working on friend interactions. Discussed testing and out automatic testing presentation. 
+* Meeting lasted 30 minutes.
