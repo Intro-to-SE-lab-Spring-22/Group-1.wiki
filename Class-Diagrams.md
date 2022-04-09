@@ -5,3 +5,4 @@
 ## Changes to the class diagram 
 * The like system just displays the number of likes, not the individual user's name
 * The friend system aggregates all users to the site 
+* The post system also contains the ability to comment on a post and share a post
