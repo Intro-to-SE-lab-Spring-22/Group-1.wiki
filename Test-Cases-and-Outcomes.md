@@ -2,26 +2,26 @@ This page will serve as documentation and will include our test cases for each u
 
 ### Login Test Cases
 1. Test if the email input is in email format
-* Outcome: Passed 
+   * Outcome: Passed 
 
 2. Test if the password input has a value / is not blank
-* Outcome: Passed 
+   * Outcome: Passed 
 
 ### Register User Test Cases
 1. Test if the email input is in email format
-* Outcome: Passed 
+   * Outcome: Passed 
 
 2. Test if the password input has a value / is not blank
-* Outcome: Passed 
+   * Outcome: Passed 
 
 ### Edit Username Test Cases
 1. Test if the username input has a value / is not blank
-* Outcome: Passed 
+   * Outcome: Passed 
 
 ### Edit Email Test Cases
 1. Test if the email input has a value / is not blank
-* Outcome: Passed 
+   * Outcome: Passed 
 
 ### Edit Password Test Cases
 1. Test if the username input has a value / is not blank
-* Outcome: Passed 
+   * Outcome: Passed 
