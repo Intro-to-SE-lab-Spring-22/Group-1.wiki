@@ -17,11 +17,17 @@ This page will serve as documentation and will include our test cases for each u
 ### Edit Username Test Cases
 1. Test if the username input has a value / is not blank
    * Outcome: Passed 
+2. Test if the username is already taken 
+
 
 ### Edit Email Test Cases
 1. Test if the email input has a value / is not blank
    * Outcome: Passed 
+2. Test if the email is already register
 
 ### Edit Password Test Cases
-1. Test if the username input has a value / is not blank
+1. Test if the password input has a value / is not blank
    * Outcome: Passed 
+2. Test that the password has been updated in the database
+
+
