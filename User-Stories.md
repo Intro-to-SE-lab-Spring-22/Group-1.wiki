@@ -4,7 +4,7 @@ As a user, I want to create an account so that I can access the social media web
 * Priority: High
 * Risk: High
 * Story Points: 10
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User needs to provide an email that is not associated with an account, first name, last name, and date of birth
     * User needs to provide a password with a length of at least 6 characters 
     * User needs to submit the information by clicking register
@@ -14,7 +14,7 @@ As a user, I want to be able to login at any time so that I can access my timeli
 * Priority: High
 * Risk: High
 * Story Points: 10
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User needs to provide a registered email
     * User needs to provide the correct, coinciding password that is stored in the database
     * User needs to click Login. A successful login will bring them to their homepage. 
@@ -24,7 +24,7 @@ As a user, I want to be able to delete my account so that I can remove my inform
 * Priority: High
 * Risk: Medium
 * Story Points: 7
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User needs to navigate to the user options drop down menu.
     * User needs to click delete account.
     * User needs to confirm that they want to delete their account by clicking "Confirm"
@@ -35,7 +35,7 @@ As a user, I want to be able to edit my account information so that it may store
 * Priority: Medium
 * Risk: Medium
 * Story Points: 5
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User needs to determine which information they want to change and click the specified field. 
     * User needs to fill the updated information in the provided text box. 
     * A successful attempt at updating the information will change the information in the database and reroute the user to the login page. 
@@ -46,7 +46,7 @@ As a user, I want to be able to logout of my account so that I can close my sess
 * Priority: High 
 * Risk: Medium
 * Story Points: 5
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User will need to navigate to the account options dropdown menu.
     * User will need to click on the Logout button. 
     * A successful attempt at logging out will clear the local window storage and reroute the user to the login page. 
@@ -57,7 +57,7 @@ As a user, I want to be able to post a status so that I can share what I am thin
 * Priority: High
 * Risk: Medium
 * Story Points: 8
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User will type the desired status into the box that says "What's on your mind (user's username)?"
     * User will click share. 
     * A successful attempt will refresh the page with the new, just-shared status at the top. Username and profile picture should be display in the post. 
@@ -67,7 +67,7 @@ As a user, I want to be able to post a status so that I can change what is on my
 * Priority: Medium
 * Risk: Low
 * Story Points: 5
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * The user will click on the edit post of their status that they want to update.
     * A new dialog box will pop up with a text box. User should type the updated-status into text box. 
     * User needs to confirm "Yes" to edit the status.
@@ -79,7 +79,7 @@ As a user, I want to be able to delete a status so that I can control what is on
 * Priority: Medium
 * Risk: Low
 * Story Points: 3
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User will need to navigate to their status that they would like to delete. 
     * User will click delete status. 
     * A confirmation dialog box will pop up to confirm deletion. User needs to click "Yes". 
@@ -91,21 +91,21 @@ As a user, I want to be able to accept friend requests so that I can connect wit
 * Priority: Low
 * Risk: Low
 * Story Points: 3
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
 
 ## User Story 10: Send a Friend Request
 As a user, I want to be able to send friend requests so that I can grow my network.
 * Priority: Low
 * Risk: Low
 * Story Points: 10
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
 
 ## User Story 11: Like a Friend's Post
 As a user, I want to be able to like a friend's post so that I can show support.
 * Priority: Low
 * Risk: Low
 * Story Points: 5
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User will need to navigate to the status that they would like to interact with. 
     * User will need to click the "like" button shaped like a circle and a thumbs up. 
     * A successful attempt will increase the number of people like this post by 1. 
@@ -115,7 +115,7 @@ As a user, I want to be able to comment on a friend's post so that I can share m
 * Priority: Medium
 * Risk: Low
 * Story Points: 4
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User will need to navigate to the status that they would like to interact with. 
     * User will type what they would like to comment in the text box that says "Make a comment on (post's username) post?"
     * User needs to click on the "Submit your comment" button.
@@ -126,7 +126,7 @@ As a user, I want to be able to share a friend's post so that it will be viewabl
 * Priority: Medium
 * Risk: Medium
 * Story Points: 7
-* Acceptance Criteria: 
+* Acceptance Criteria & Testing: 
     * User will need to navigate to the status that they would like to share. 
     * User will click on the "Share" button in the top right corner of the post. 
     * A dialog box will appear to confirm that the user wants to share the status. User needs to click "Yes"
