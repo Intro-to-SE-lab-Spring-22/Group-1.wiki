@@ -52,3 +52,13 @@
 ## Date: 3/28/2022
 * Working on friend interactions. Discussed testing and out automatic testing presentation. 
 * Meeting lasted 30 minutes.
+
+# Meeting - 10
+## Date: 4/4/2022
+* End of spring 3. Fixed comment and share. Demonstration 
+* Meeting lasted 1 hour.
+
+# Meeting - 11
+## Date: 4/11/2022
+* Went over sprint 4. Decided on 2 new requirements. 
+* Meeting lasted 1 hour.
